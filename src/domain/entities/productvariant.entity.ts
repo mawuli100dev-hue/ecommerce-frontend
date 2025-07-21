@@ -1,8 +1,8 @@
 import { Currency } from "../enums/Currency.enum";
 import ICartItem from "./cartItem.entity";
-import IOrderItem from "./orderItem.entity";
+import IOrderItem from "./orderitem.entity";
 import IProduct from "./product.entity";
-import IProductImage from "./productImage.entity";
+import { IProductImage } from "./productimage.entity";
 import IPromotion from "./promotion.entity";
 import IReview from "./review.entity";
 

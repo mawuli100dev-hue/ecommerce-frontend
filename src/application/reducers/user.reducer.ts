@@ -1,11 +1,6 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 import IUser from "@/domain/entities/user.entity";
-
-interface UserState {
-  loading: boolean;
-  error: string | null;
-  user?: IUser | null;
-}
+import { UserState } from "../types/state.types";
 
 const initialState: UserState = {
   loading: false,
@@ -17,20 +12,25 @@ const userSlice = createSlice({
   name: "user",
   initialState,
   reducers: {
-    setUser(state, action: PayloadAction<IUser>) {
-      state.loading = false;
-      state.user = action.payload;
-    },
-    setUserLoading(state) {
+    fetchUserRequest(state) {
       state.loading = true;
       state.error = null;
     },
-    setUserError(state, action: PayloadAction<string>) {
-      state.error = action.payload;
+    fetchUserSuccess(state, action: PayloadAction<any>) {
       state.loading = false;
+      state.user = action.payload;
+    },
+    fetchUserFailure(state, action: PayloadAction<string>) {
+      state.loading = false;
+      state.error = action.payload;
+    },
+    resetUser(state) {
+      state.loading = false;
+      state.error = null;
+      state.user = null;
     },
   },
 });
 
-export const { setUser, setUserLoading, setUserError } = userSlice.actions;
+export const { fetchUserRequest, fetchUserSuccess, fetchUserFailure, resetUser } = userSlice.actions;
 export default userSlice.reducer;

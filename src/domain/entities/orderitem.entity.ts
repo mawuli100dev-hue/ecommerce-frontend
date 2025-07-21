@@ -1,4 +1,4 @@
-import IProductVariant from "./productVariant.entity";
+import IProductVariant from "./productvariant.entity";
 
 export interface IOrderItem {
   id: number;

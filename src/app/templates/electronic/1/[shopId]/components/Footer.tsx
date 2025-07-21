@@ -1,0 +1,75 @@
+export default function Footer() {
+  return (
+    <footer className="bg-gray-800 text-white py-8">
+      <div className="container mx-auto px-4">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h3 className="text-lg font-semibold mb-4">ShopNext</h3>
+            <p className="text-gray-400">Votre boutique en ligne moderne avec les dernières technologies.</p>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4">Liens rapides</h4>
+            <ul className="space-y-2 text-gray-400">
+              <li>
+                <a href="/" className="hover:text-white">
+                  Accueil
+                </a>
+              </li>
+              <li>
+                <a href="/categories" className="hover:text-white">
+                  Catégories
+                </a>
+              </li>
+              <li>
+                <a href="/about" className="hover:text-white">
+                  À propos
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4">Support</h4>
+            <ul className="space-y-2 text-gray-400">
+              <li>
+                <a href="/contact" className="hover:text-white">
+                  Contact
+                </a>
+              </li>
+              <li>
+                <a href="/faq" className="hover:text-white">
+                  FAQ
+                </a>
+              </li>
+              <li>
+                <a href="/shipping" className="hover:text-white">
+                  Livraison
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4">Suivez-nous</h4>
+            <div className="flex space-x-4">
+              <a href="#" className="text-gray-400 hover:text-white">
+                Facebook
+              </a>
+              <a href="#" className="text-gray-400 hover:text-white">
+                Twitter
+              </a>
+              <a href="#" className="text-gray-400 hover:text-white">
+                Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+          <p>&copy; 2024 ShopNext. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+  )
+}

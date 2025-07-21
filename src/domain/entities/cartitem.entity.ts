@@ -1,5 +1,6 @@
 import ICart from "./cart.entity";
-import IProductVariant from "./productVariant.entity";
+import { IProductVariant } from "./productvariant.entity";
+
 
 export interface ICartItem {
   id: number;
