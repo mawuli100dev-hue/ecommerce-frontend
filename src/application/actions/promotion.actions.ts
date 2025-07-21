@@ -1,4 +1,4 @@
-import { PromotionService } from '../service/promotion.service';
+import { PromotionService } from '../services/promotion.service';
 import {
   fetchPromotionsRequest,
   fetchPromotionsSuccess,

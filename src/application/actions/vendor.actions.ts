@@ -1,4 +1,4 @@
-import { VendorService } from '../service/vendor.service';
+import { VendorService } from '../services/vendor.service';
 import {
   fetchVendorRequest,
   fetchVendorSuccess,

@@ -1,4 +1,4 @@
-import { OrderService } from '../service/order.service';
+import { OrderService } from '../services/order.service';
 import {
   fetchOrdersRequest,
   fetchOrdersSuccess,

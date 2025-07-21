@@ -1,7 +1,7 @@
 
 import IUser from '@/domain/entities/user.entity';
 import { fetchUserRequest, fetchUserSuccess, fetchUserFailure, resetUser } from '../reducers/user.reducer';
-import { UserService } from '../service/user.service';
+import { UserService } from '../services/user.service';
 
 export const fetchUser = (userId: number) => async (dispatch: any) => {
     dispatch(fetchUserRequest());
@@ -37,7 +37,7 @@ export const deleteUser = (userId: number) => async (dispatch: any) => {
     dispatch(fetchUserRequest());
     try {
         await UserService.deleteUser(userId);
-        dispatch(resetUser()); 
+        dispatch(resetUser());
     } catch (error: any) {
         dispatch(fetchUserFailure(error.message));
     }

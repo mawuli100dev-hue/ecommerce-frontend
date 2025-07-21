@@ -1,5 +1,5 @@
 import { loginFailure, loginRequest, loginSuccess, logout } from "../reducers/auth.reducer";
-import { AuthService } from "../service/auth.service";
+import { AuthService } from "../services/auth.service";
 
 
 export const loginAction = (credentials: { email: string; password: string }) => async (dispatch: any) => {

@@ -1,4 +1,4 @@
-import { ProductVariantService } from '../service/productvariant.service';
+import { ProductVariantService } from '../services/productvariant.service';
 import {
   fetchProductVariantsRequest,
   fetchProductVariantsSuccess,

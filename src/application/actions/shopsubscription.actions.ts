@@ -1,4 +1,4 @@
-import { ShopSubscriptionService } from '../service/shopsubscription.service';
+import { ShopSubscriptionService } from '../services/shopsubscription.service';
 import {
   fetchShopSubscriptionsRequest,
   fetchShopSubscriptionsSuccess,

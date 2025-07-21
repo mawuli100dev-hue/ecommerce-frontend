@@ -1,4 +1,4 @@
-import { TicketService } from '../service/ticket.service';
+import { TicketService } from '../services/ticket.service';
 import {
   fetchTicketsRequest,
   fetchTicketsSuccess,

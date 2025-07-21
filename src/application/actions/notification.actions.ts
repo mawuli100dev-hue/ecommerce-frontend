@@ -1,4 +1,4 @@
-import { NotificationService } from '../service/notification.service';
+import { NotificationService } from '../services/notification.service';
 import {
   fetchNotificationsRequest,
   fetchNotificationsSuccess,

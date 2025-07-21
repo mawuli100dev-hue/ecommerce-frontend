@@ -1,4 +1,4 @@
-import { UserActivityService } from '../service/useractivity.service';
+import { UserActivityService } from '../services/useractivity.service';
 import {
   fetchuserActivitiesRequest,
   fetchuserActivitiesSuccess,

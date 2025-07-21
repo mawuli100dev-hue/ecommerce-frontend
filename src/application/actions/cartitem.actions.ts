@@ -1,5 +1,5 @@
 import { addCartItem, deleteCartItem, fetchCartItemsFailure, fetchCartItemsRequest, updateCartItem } from '../reducers/cartitem.reducer';
-import { CartItemService } from '../service/cartitem.service';
+import { CartItemService } from '../services/cartitem.service';
 
 
 export const createCartitemAction = (cartitemData: any) => async (dispatch: any) => {

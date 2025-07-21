@@ -1,4 +1,4 @@
-import { SubsiteService } from '../service/subsite.service';
+import { SubsiteService } from '../services/subsite.service';
 import {
   fetchSubsitesRequest,
   fetchSubsitesSuccess,

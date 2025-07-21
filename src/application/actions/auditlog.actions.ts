@@ -1,4 +1,4 @@
-import { AuditLogService } from '../service/auditlog.service';
+import { AuditLogService } from '../services/auditlog.service';
 import {
   fetchAuditLogsRequest,
   fetchAuditLogsSuccess,

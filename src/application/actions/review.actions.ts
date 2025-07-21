@@ -1,4 +1,4 @@
-import { ReviewService } from '../service/review.service';
+import { ReviewService } from '../services/review.service';
 import {
   fetchReviewsRequest,
   fetchReviewsSuccess,

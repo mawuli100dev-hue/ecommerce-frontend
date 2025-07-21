@@ -1,4 +1,4 @@
-import { NewsletterSubscriptionService } from '../service/newslettersubscription.service';
+import { NewsletterSubscriptionService } from '../services/newslettersubscription.service';
 import {
   fetchNewsletterSubscriptionsRequest,
   fetchNewsletterSubscriptionsSuccess,

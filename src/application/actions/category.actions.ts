@@ -1,4 +1,4 @@
-import { CategoryService } from '../service/category.service';
+import { CategoryService } from '../services/category.service';
 import {
   fetchcategoriesRequest,
   fetchcategoriesSuccess,

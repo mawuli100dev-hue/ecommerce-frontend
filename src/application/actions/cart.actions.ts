@@ -1,4 +1,4 @@
-import { CartService } from '../service/cart.service';
+import { CartService } from '../services/cart.service';
 import {
   fetchCartsRequest,
   fetchCartsSuccess,

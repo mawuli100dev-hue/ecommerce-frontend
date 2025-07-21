@@ -1,4 +1,4 @@
-import { ProductImageService } from '../service/productimage.service';
+import { ProductImageService } from '../services/productimage.service';
 import {
   fetchProductImagesRequest,
   fetchProductImagesSuccess,

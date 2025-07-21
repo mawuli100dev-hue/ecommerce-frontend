@@ -1,4 +1,4 @@
-import { ProductService } from '../service/product.service';
+import { ProductService } from '../services/product.service';
 import {
   fetchProductsRequest,
   fetchProductsSuccess,

@@ -1,4 +1,4 @@
-import { RefundService } from '../service/refund.service';
+import { RefundService } from '../services/refund.service';
 import {
   fetchRefundsRequest,
   fetchRefundsSuccess,
